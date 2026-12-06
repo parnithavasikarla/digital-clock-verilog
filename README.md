@@ -37,3 +37,8 @@ The design is tested using a Verilog testbench. GTKWave is used to observe the c
 Conclusion
 
 The project demonstrates a digital clock design using Verilog HDL and verifies its operation through simulation.
+## GTKWave Simulation Output
+
+The following waveform shows the simulation results of the Digital Clock design using GTKWave.
+
+![Digital Clock GTKWave Output](digital_clock_output.png)
