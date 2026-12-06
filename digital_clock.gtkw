@@ -1,0 +1,29 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Sun Dec 06 12:10:24 2026
+[*]
+[dumpfile] "C:\Users\vasik\Desktop\digital_clock_verilog\src\testbench\digital_clock.vcd"
+[dumpfile_mtime] "Sun Dec 06 11:52:23 2026"
+[dumpfile_size] 4495
+[savefile] "C:\Users\vasik\Desktop\digital_clock_verilog\src\testbench\digital_clock.gtkw"
+[timestart] 252
+[size] 1536 793
+[pos] -191 -186
+*-6.444271 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_digital_clock.
+[sst_width] 197
+[signals_width] 126
+[sst_expanded] 1
+[sst_vpaned_height] 221
+@28
+tb_digital_clock.clk
+@22
+tb_digital_clock.hours[4:0]
+@23
+tb_digital_clock.minutes[5:0]
+@28
+tb_digital_clock.reset
+@22
+tb_digital_clock.seconds[5:0]
+[pattern_trace] 1
+[pattern_trace] 0
